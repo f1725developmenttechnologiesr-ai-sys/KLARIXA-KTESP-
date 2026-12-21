@@ -27,18 +27,18 @@ class KeiversiApp extends StatelessWidget {
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
-  static const List<_Module> _modules = [
-    _Module('K-Telefonía', 'Diagnóstico y flasheo (libimobiledevice, ADB)', Icons.phone_android),
-    _Module('K-Automotriz', 'OBD2, escáneres Bluetooth, códigos DTC', Icons.directions_car),
-    _Module('K-Aire', 'HVAC, refrigerantes, carga térmica', Icons.ac_unit),
-    _Module('K-Color', 'ColorScan, espectrofotómetro, fórmulas OEM', Icons.palette),
-    _Module('K-Pulido', 'Detección de rayón, RPM, compuestos', Icons.brightness_high),
-    _Module('K-Resina', 'Planos de vertido, geometría áurea', Icons.layers),
-    _Module('K-PC', 'Diagnóstico y reparación de hardware', Icons.computer),
-    _Module('KST', 'Movilidad universal (patines a aviones)', Icons.route),
-    _Module('K Roads Control', 'Malla hexagonal, fiscalización de rutas', Icons.map),
-    _Module('KLX', 'Token mesh, transacciones peer-to-peer', Icons.token),
-    _Module('KSHIELD', 'Defensa fractal de 9 capas', Icons.shield),
+  static const List<Module> _modules = [
+    Module('K-Telefonía', 'Diagnóstico y flasheo (libimobiledevice, ADB)', Icons.phone_android),
+    Module('K-Automotriz', 'OBD2, escáneres Bluetooth, códigos DTC', Icons.directions_car),
+    Module('K-Aire', 'HVAC, refrigerantes, carga térmica', Icons.ac_unit),
+    Module('K-Color', 'ColorScan, espectrofotómetro, fórmulas OEM', Icons.palette),
+    Module('K-Pulido', 'Detección de rayón, RPM, compuestos', Icons.brightness_high),
+    Module('K-Resina', 'Planos de vertido, geometría áurea', Icons.layers),
+    Module('K-PC', 'Diagnóstico y reparación de hardware', Icons.computer),
+    Module('KST', 'Movilidad universal (patines a aviones)', Icons.route),
+    Module('K Roads Control', 'Malla hexagonal, fiscalización de rutas', Icons.map),
+    Module('KLX', 'Token mesh, transacciones peer-to-peer', Icons.token),
+    Module('KSHIELD', 'Defensa fractal de 9 capas', Icons.shield),
   ];
 
   @override
@@ -75,15 +75,15 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-class _Module {
+class Module {
   final String name;
   final String desc;
   final IconData icon;
-  const _Module(this.name, this.desc, this.icon);
+  const Module(this.name, this.desc, this.icon);
 }
 
 class ModuleScreen extends StatelessWidget {
-  final _Module module;
+  final Module module;
   const ModuleScreen({super.key, required this.module});
 
   @override
