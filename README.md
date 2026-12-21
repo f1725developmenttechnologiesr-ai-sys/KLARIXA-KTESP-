@@ -1,4 +1,4 @@
-
+cat > README.md << 'EOF'
 # KEIVERsi KTESP - Total Edition Suite Pro
 
 **F1725 Development Technologies | EinsRos Global Cortex Ultd**
