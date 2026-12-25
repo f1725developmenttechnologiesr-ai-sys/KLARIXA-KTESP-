@@ -1,7 +1,7 @@
-name: keiversi_ktesp
-description: "KEIVERsi KTESP - Total Edition Suite Pro. Ecosistema modular, soberano, local-first. F1725 Development Technologies."
+name: klarixa_ktesp
+description: "Klarixa KTESP - Total Edition Suite Pro. φ 1.618 · Local-first · Open Source"
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.0.0+1
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -9,7 +9,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.6
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.2
+  image_picker: ^1.0.7
 
 dev_dependencies:
   flutter_test:
