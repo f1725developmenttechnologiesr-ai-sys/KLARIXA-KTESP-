@@ -51,3 +51,4 @@ test/
 build/
 .flutter-plugins*
 .packages
+ios/
