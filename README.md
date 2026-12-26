@@ -68,4 +68,5 @@ No depende de APIs centralizadas ni de la nube de terceros. El usuario es el nod
 
 © 2026 **EinsRos Global Cortex Ultd**. Todos los derechos reservados.
 Desarrollado por **Freddy Adrián Sánchez Colmenares** (F1725 Development Technologies).
-Proyecto soberano.
+
+**Licencia soberana:** uso libre con atribución al autor. No autorizada la apropiación corporativa, comercialización por terceros, o integración en productos de pago sin consentimiento expreso y por escrito del autor. El código es del nodo, no del intermediario.
