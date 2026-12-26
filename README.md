@@ -29,11 +29,10 @@ No depende de APIs centralizadas ni de la nube de terceros. El usuario es el nod
 
 ## Módulos Activos (Suite Creativa)
 
-### ✅ Lienzo (Funcional)
-- Dibujo libre con geometría φ de fondo.
-- Toolbar que se oculta al trabajar (auto-hide 2.5s).
-- Guardado local en PNG (sin nube).
-- Paleta dorada φ (#D4AF37) + cyan.
+### ✅ En el APK hoy
+- **Home φ:** UI con espiral áurea, paleta dorada (#D4AF37) + cyan, 7 tarjetas de módulo.
+- **Lienzo:** dibujo libre, toolbar auto-hide (2.5 s), guardado PNG local, espiral φ real.
+- **SYS.LOCK:** indicador de KSHIELD en el footer (visual, no operativo aún).
 
 ### 🚧 En Construcción
 - **OCR:** Reconocimiento de texto (Tesseract local).
@@ -43,28 +42,10 @@ No depende de APIs centralizadas ni de la nube de terceros. El usuario es el nod
 - **Autotune:** Pitch en vivo.
 - **Texto 3D:** Fuentes y animación.
 
-## Módulos Futuros (Roadmap)
-
-### KTECH (Oficios Técnicos)
-- **K-Telefonía:** Diagnóstico y flasheo (libimobiledevice, ADB).
-- **K-Automotriz:** OBD2, scanners Bluetooth, códigos DTC.
-- **K-Aire:** HVAC, refrigerantes, carga térmica.
-- **K-Color:** ColorScan, espectrofotómetros, fórmulas OEM.
-- **K-Pulido:** Detección de rayón, RPM, compuestos.
-- **K-Resina:** Planos de vertido, geometría áurea.
-- **K-PC:** Diagnóstico y reparación de hardware.
-
-### Movilidad e Infraestructura
-- **KST (Keiver's Smart Transport):** Movilidad universal (patines a aviones).
-- **K Roads Control:** Malla hexagonal, fiscalización de rutas, pulsos automáticos.
-
-### Economía Mesh
-- **KLX:** Token nativo para transacciones peer-to-peer sin intermediarios bancarios.
-
-## Stack Técnico
+## Stack Técnico (real)
 
 - **Frontend/Mobile:** Flutter (Dart) · Android-first
-- **Base de Datos:** SQLite (local-first)
+- **Persistencia:** SQLite (sqflite, local-first)
 - **Build:** GitHub Actions (CI/CD)
 - **IA:** OpenJarvis (Local)
 - **Red:** WireGuard, BLE Mesh, 5G (pendiente)
@@ -72,14 +53,11 @@ No depende de APIs centralizadas ni de la nube de terceros. El usuario es el nod
 ## Roadmap
 
 - [x] Definición de arquitectura fractal y KSHIELD.
-- [x] Diseño de módulos KTECH y KST.
 - [x] Núcleo Flutter (UI/UX KTESP con φ 1.618).
 - [x] Módulo Lienzo funcional (dibujo + auto-hide + guardado local).
-- [ ] Implementación de red mesh y cifrado I/O de 9 capas.
+- [ ] KSHIELD operativo (cifrado I/O real).
 - [ ] Módulos OCR, AR, Audio, Video, Autotune, Texto 3D.
-- [ ] Integración de KLX (Token Mesh).
-- [ ] Lanzamiento Fase 1: Distribución Cel a Cel (Códigos de activación).
-- [ ] Lanzamiento Fase 2: Whop + RevenueCat.
+- [ ] Red mesh + cifrado I/O de 9 capas.
 
 ## Avatar y Guardián
 
